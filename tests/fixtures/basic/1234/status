@@ -1,0 +1,7 @@
+Name:	my (app) x
+Umask:	0022
+State:	S (sleeping)
+Uid:	1000	1000	1000	1000
+VmSize:	  204800 kB
+VmRSS:	   51200 kB
+VmSwap:	    1024 kB

@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/procsim.dir/link.d CMakeFiles/procsim.dir/src/main.cpp.o -o procsim  libprocsim_core.a

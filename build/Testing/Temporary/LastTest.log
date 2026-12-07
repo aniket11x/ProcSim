@@ -1,0 +1,51 @@
+Start testing: Dec 07 12:45 IST
+----------------------------------------------------------
+1/3 Testing: readers
+1/3 Test: readers
+Command: "/home/aniket/Desktop/IITGOA/OS Project/ProcSim/procsim/build/test_readers"
+Directory: /home/aniket/Desktop/IITGOA/OS Project/ProcSim/procsim/build
+"readers" start time: Dec 07 12:45 IST
+Output:
+----------------------------------------------------------
+all passed
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"readers" end time: Dec 07 12:45 IST
+"readers" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/3 Testing: model
+2/3 Test: model
+Command: "/home/aniket/Desktop/IITGOA/OS Project/ProcSim/procsim/build/test_model"
+Directory: /home/aniket/Desktop/IITGOA/OS Project/ProcSim/procsim/build
+"model" start time: Dec 07 12:45 IST
+Output:
+----------------------------------------------------------
+all passed
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"model" end time: Dec 07 12:45 IST
+"model" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/3 Testing: dashboard
+3/3 Test: dashboard
+Command: "/home/aniket/Desktop/IITGOA/OS Project/ProcSim/procsim/build/test_dashboard"
+Directory: /home/aniket/Desktop/IITGOA/OS Project/ProcSim/procsim/build
+"dashboard" start time: Dec 07 12:45 IST
+Output:
+----------------------------------------------------------
+all passed
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"dashboard" end time: Dec 07 12:45 IST
+"dashboard" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 07 12:45 IST

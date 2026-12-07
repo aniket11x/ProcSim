@@ -1,0 +1,2 @@
+/usr/bin/ar qc libprocsim_core.a CMakeFiles/procsim_core.dir/src/collect/cpu_reader.cpp.o CMakeFiles/procsim_core.dir/src/collect/mem_reader.cpp.o CMakeFiles/procsim_core.dir/src/collect/proc_reader.cpp.o CMakeFiles/procsim_core.dir/src/collect/sys_reader.cpp.o CMakeFiles/procsim_core.dir/src/model/store.cpp.o CMakeFiles/procsim_core.dir/src/model/view_model.cpp.o CMakeFiles/procsim_core.dir/src/alert/alert_engine.cpp.o CMakeFiles/procsim_core.dir/src/ui/dashboard.cpp.o CMakeFiles/procsim_core.dir/src/app.cpp.o
+/usr/bin/ranlib libprocsim_core.a

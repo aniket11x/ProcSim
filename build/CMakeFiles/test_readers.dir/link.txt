@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/test_readers.dir/link.d CMakeFiles/test_readers.dir/tests/test_readers.cpp.o -o test_readers  libprocsim_core.a

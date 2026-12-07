@@ -1,0 +1,8 @@
+/home/aniket/Desktop/IITGOA/OS Project/ProcSim/procsim/build/CMakeFiles/procsim_core.dir
+/home/aniket/Desktop/IITGOA/OS Project/ProcSim/procsim/build/CMakeFiles/procsim.dir
+/home/aniket/Desktop/IITGOA/OS Project/ProcSim/procsim/build/CMakeFiles/test_readers.dir
+/home/aniket/Desktop/IITGOA/OS Project/ProcSim/procsim/build/CMakeFiles/test_model.dir
+/home/aniket/Desktop/IITGOA/OS Project/ProcSim/procsim/build/CMakeFiles/test_dashboard.dir
+/home/aniket/Desktop/IITGOA/OS Project/ProcSim/procsim/build/CMakeFiles/test.dir
+/home/aniket/Desktop/IITGOA/OS Project/ProcSim/procsim/build/CMakeFiles/edit_cache.dir
+/home/aniket/Desktop/IITGOA/OS Project/ProcSim/procsim/build/CMakeFiles/rebuild_cache.dir
